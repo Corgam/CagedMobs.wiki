@@ -1,6 +1,6 @@
 Caged Mobs uses vanilla data pack system, with predefined json files to add all supported entities and environments.
 
-**### Entities**
+** ### Entities**
 
 ***
 
