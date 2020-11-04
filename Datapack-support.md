@@ -4,6 +4,7 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
 ***
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
+    * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 
 
