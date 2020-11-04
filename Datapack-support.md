@@ -1,38 +1,124 @@
-Caged Mobs uses vanilla data pack system, with predefined json files to add all supported entities and environments. You can create and share your own data packs to add new or alter the mod. As a mod developer, you can also add built-in support for Caged Mobs by using your mod's data foler.
+Caged Mobs uses vanilla data pack system, with predefined json files to add all supported entities and environments. You can create and share your own data packs to add new or alter the mod. As a mod developer, you can also add built-in support for Caged Mobs by using your mod's data folder.
 
-### **Table of Contents**
+# **Table of Contents**
 ***
 
-* Entities
-* Environments
+* [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
+* [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 
 
-### **Entities**
+# **Entities**
 
 ***
+Entities json are used to add a support for entity, so it can be sampled with DNA Sampler and put inside a cage.
+As an example of how to add your own new entity I will use an already supported chicken from vanilla Minecraft:
 
-`
     {
-	"type": "cagedmobs:mob_data",
-	"entity": "minecraft:pig",
-	"samplerTier": 1,
-	"environments": ["farm"],
-	"growTicks": 1100,
-	"results": [
+	    "type": "cagedmobs:mob_data",
+	    "entity": "minecraft:chicken",
+	    "samplerTier": 1,
+	    "environments": ["farm"],
+	    "growTicks": 1100,
+	    "results": [
+		{
+			"chance": 0.5,
+			"output": {
+				"item": "minecraft:feather"
+			},
+			"minAmount": 1,
+			"maxAmount": 2
+		},
 		{
 			"chance": 0.8,
 				"output": {
-					"item": "minecraft:porkchop"
+					"item": "minecraft:chicken"
 				},
 				"output_cooked": {
-					"item": "minecraft:cooked_porkchop"
+					"item": "minecraft:cooked_chicken"
 				},
 				"minAmount": 1,
-				"maxAmount": 3
+				"maxAmount": 1
+		},
+		{
+			"chance": 0.4,
+			"output": {
+				"item": "minecraft:egg"
+			},
+			"minAmount": 1,
+			"maxAmount": 1
 		}
-	]	
+	    ]
     }
-`
 
-### **Environments**
+
+Where:
+
+* **type** - it represents the type of the recipe, leave it as "cagedmobs:mob_data" to add new entity.
+
+* **entity** - it shows the registry key path for entity. First part before the colon is a mod id and the second part is entities registry key. In our chicken example "minecraft:chicken", "minecraft" is a mod id for vanilla minecraft and "chicken" is a registry key for entities registry.
+
+* **samplerTier** - it says which tier of DNA Sampler is needed to sample this entity. Currently 3 tiers are supported. Tier 1 - Iron DNA Sampler, 2 - Diamond DNA Sampler and Tier 3 - Netherite DNA Sampler. Our chicken is not picky, it can be sampled already by tier 1.
+
+* **environments** - is a list of cage environments in which this entity can live, for full list of avaiable environments look through environments jsons. For example our chicken can only live in "farm" environment. We can set two or more envionments by adding comma: ["farm","nether"].
+
+* **growTicks** - how many ticks it will take to fully grow entity inside the cage. Drops from our chicken can be collected after 1100 minecraft ticks.
+
+* **results** - is a list of drops, which the entity can drop. Let's once again look at our chicken. It has 3 different items: feather, chicken (as a meat) and an egg. Each of them has a procentage **chance** for a roll, a **minAmount** and **maxAmount** which represent the range of how many copies of given item it will drop and **output** representing ItemStack object.
+
+### Upgrades:
+
+For **Cooking Upgrade** alternative item just add **output_cooked** field as in our chicken example.
+
+If you want a drop to be only avaiable with **Lighting Upgrade** add **lightning** field with true value as in creeper example below.
+
+    {
+	    "type": "cagedmobs:mob_data",
+	    "entity": "minecraft:creeper",
+	    "samplerTier": 2,
+	    "environments": ["cave"],
+	    "growTicks": 1100,
+	    "results": [
+		{
+			"chance": 0.75,
+			"output": {
+				"item": "minecraft:gunpowder"
+			},
+			"minAmount": 1,
+			"maxAmount": 2
+		},
+		{
+			"lightning": true,
+			"chance": 0.05,
+				"output": {
+					"item": "minecraft:creeper_head"
+				},
+				"minAmount": 1,
+				"maxAmount": 1
+		}
+	    ]
+	
+    }
+
+
+
+# **Environments**
 ***
+
+Environments json are used to add a new cage environment for entities to live in.
+As an example of how to add your own environment I will use an already supported farm envionment:
+
+    {
+	    "type": "cagedmobs:env_data",
+	    "input": {
+		"item": "minecraft:hay_block"
+	    },
+	    "render": "minecraft:hay_block",
+	    "categories": ["farm"]
+    }
+
+Where:
+
+* **type** - it represents the type of the recipe, leave it as "cagedmobs:env_data" to add new environment.
+* **input** - it represents which item needs to be right clicked with on the cage to set up this environment. In our farm example, player needs to right click the cage with a hay block.
+* **render** - specifies which block the cage needs to render on the floor of the cage.
+* **categories** - is a list of strings, which contains all the environments categories that the entity can live in. In other words, each entity recipe has a **environments** list, that specifies which environments an entity can live in.
