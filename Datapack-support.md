@@ -2,9 +2,6 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
 
 Entities
 
-`test`
-
-
 `{
 	"type": "cagedmobs:mob_data",
 	"entity": "minecraft:pig",
@@ -25,7 +22,6 @@ Entities
 		}
 	]
 	
-}
-`
+}`
 
 Environments
