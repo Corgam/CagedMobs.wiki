@@ -20,8 +20,7 @@ Entities
 				"minAmount": 1,
 				"maxAmount": 3
 		}
-	]
-	
+	]	
 }`
 
 Environments
