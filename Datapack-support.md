@@ -68,7 +68,7 @@ Where:
 
 ### Upgrades:
 
-For **Cooking Upgrade** alternative item just add **output_cooked** field as in our chicken example.
+For **Cooking Upgrade** to implement an alternative cooked item just add **output_cooked** field as in our chicken example.
 
 If you want a drop to be only avaiable with **Lighting Upgrade** add **lightning** field with true value as in creeper example below.
 
