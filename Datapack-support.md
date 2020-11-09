@@ -15,12 +15,12 @@ Entities json are used to add a support for entity, so it can be sampled with DN
 As an example of how to add your own new entity I will use an already supported chicken from vanilla Minecraft:
 
     {
-	    "type": "cagedmobs:mob_data",
-	    "entity": "minecraft:chicken",
-	    "samplerTier": 1,
-	    "environments": ["farm"],
-	    "growTicks": 1100,
-	    "results": [
+	"type": "cagedmobs:mob_data",
+	"entity": "minecraft:chicken",
+	"samplerTier": 1,
+	"environments": ["farm"],
+	"growTicks": 1200,
+	"results": [
 		{
 			"chance": 0.5,
 			"output": {
@@ -48,7 +48,8 @@ As an example of how to add your own new entity I will use an already supported 
 			"minAmount": 1,
 			"maxAmount": 1
 		}
-	    ]
+	]
+	
     }
 
 
@@ -68,17 +69,20 @@ Where:
 
 ### Upgrades:
 
-For **Cooking Upgrade** to implement an alternative cooked item just add **output_cooked** field as in our chicken example.
+To implement an alternative cooked item with **Cooking Upgrade** just add **output_cooked** field as in our chicken example above.
 
-If you want a drop to be only avaiable with **Lighting Upgrade** add **lightning** field with true value as in creeper example below.
+If you want a drop to be only available with **Lighting Upgrade** add **lightning** field with true value as in creeper example below.
+
+The same goes for the **Arrow Upgrade**, add a field **needsArrow** with true value if you want the drop to be only available in cages with Arrow Upgrade, as in the creeper example below.
+
 
     {
-	    "type": "cagedmobs:mob_data",
-	    "entity": "minecraft:creeper",
-	    "samplerTier": 2,
-	    "environments": ["cave"],
-	    "growTicks": 1100,
-	    "results": [
+	"type": "cagedmobs:mob_data",
+	"entity": "minecraft:creeper",
+	"samplerTier": 2,
+	"environments": ["cave"],
+	"growTicks": 1200,
+	"results": [
 		{
 			"chance": 0.75,
 			"output": {
@@ -95,11 +99,20 @@ If you want a drop to be only avaiable with **Lighting Upgrade** add **lightning
 				},
 				"minAmount": 1,
 				"maxAmount": 1
-		}
-	    ]
+		},
+		{
+			"needsArrow": true,
+			"chance": 0.005,
+			"output": {
+				"item": "minecraft:music_disc_13"
+			},
+			"minAmount": 1,
+			"maxAmount": 1
+		},
+		{other music discs...}
+	]
 	
     }
-
 
 
 # **Environments**
@@ -109,12 +122,13 @@ Environments json are used to add a new cage environment for entities to live in
 As an example of how to add your own environment I will use an already supported farm envionment:
 
     {
-	    "type": "cagedmobs:env_data",
-	    "input": {
-		"item": "minecraft:hay_block"
-	    },
-	    "render": "minecraft:hay_block",
-	    "categories": ["farm"]
+	"type": "cagedmobs:env_data",
+	"input": {
+		"item": "minecraft:grass_block"
+	},
+	"render": "minecraft:grass_block",
+	"growModifier": 1.0,
+	"categories": ["farm"]
     }
 
 Where:
@@ -122,4 +136,5 @@ Where:
 * **type** - it represents the type of the recipe, leave it as "cagedmobs:env_data" to add new environment.
 * **input** - it represents which item needs to be right clicked with on the cage to set up this environment. In our farm example, player needs to right click the cage with a hay block.
 * **render** - specifies which block the cage needs to render on the floor of the cage.
+* **growModifier** - modifies how quick the entities inside the cage with this environment will grow (1.0 by default). Bigger number = faster growth.
 * **categories** - is a list of strings, which contains all the environments categories that the entity can live in. In other words, each entity recipe has a **environments** list, that specifies which environments an entity can live in.
