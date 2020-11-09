@@ -1,4 +1,4 @@
-Caged Mobs uses vanilla data pack system, with predefined json files to add all supported entities and environments. You can create and share your own data packs to add new or alter the mod. As a mod developer, you can also add built-in support for Caged Mobs by using your mod's data folder.
+Caged Mobs uses vanilla data pack system, with predefined json files to add all supported entities and environments. You can create and share your own data packs to add new content or alter the mod. As a mod developer, you can also add built-in support for Caged Mobs by using your mod's data folder.
 
 # **Table of Contents**
 ***
