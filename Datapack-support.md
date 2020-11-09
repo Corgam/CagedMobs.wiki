@@ -136,5 +136,5 @@ Where:
 * **type** - it represents the type of the recipe, leave it as "cagedmobs:env_data" to add new environment.
 * **input** - it represents which item needs to be right clicked with on the cage to set up this environment. In our farm example, player needs to right click the cage with a hay block.
 * **render** - specifies which block the cage needs to render on the floor of the cage.
-* **growModifier** - modifies how quick the entities inside the cage with this environment will grow (1.0 by default). Bigger number = faster growth.
+* **growModifier** - modifies the growth rate of entities in the cage with this environment (1.0 by default). Bigger number = faster growth.
 * **categories** - is a list of strings, which contains all the environments categories that the entity can live in. In other words, each entity recipe has a **environments** list, that specifies which environments an entity can live in.
