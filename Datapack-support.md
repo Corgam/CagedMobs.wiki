@@ -17,6 +17,12 @@ As an example of how to add your own new entity I will use an already supported 
     {
 	"type": "cagedmobs:mob_data",
 	"entity": "minecraft:chicken",
+    "conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"samplerTier": 1,
 	"environments": ["farm"],
 	"growTicks": 1200,
@@ -57,6 +63,8 @@ Where:
 
 * **type** - it represents the type of the recipe, leave it as "cagedmobs:mob_data" to add new entity.
 
+* **conditions** - used by Forge. Only thing that needs to be changed is the **modid** inside it. Replace it with mod ID for which your entity json is written.
+
 * **entity** - it shows the registry key path for entity. First part before the colon is a mod id and the second part is entities registry key. In our chicken example "minecraft:chicken", "minecraft" is a mod id for vanilla minecraft and "chicken" is a registry key for entities registry.
 
 * **samplerTier** - it says which tier of DNA Sampler is needed to sample this entity. Currently 3 tiers are supported. Tier 1 - Iron DNA Sampler, 2 - Diamond DNA Sampler and Tier 3 - Netherite DNA Sampler. Our chicken is not picky, it can be sampled already by tier 1.
@@ -78,6 +86,12 @@ The same goes for the **Arrow Upgrade**, add a field **needsArrow** with true va
 
     {
 	"type": "cagedmobs:mob_data",
+    "conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"entity": "minecraft:creeper",
 	"samplerTier": 2,
 	"environments": ["cave"],
@@ -123,10 +137,16 @@ As an example of how to add your own environment I will use an already supported
 
     {
 	"type": "cagedmobs:env_data",
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"input": {
-		"item": "minecraft:grass_block"
+		"item": "minecraft:hay_block"
 	},
-	"render": "minecraft:grass_block",
+	"render": "minecraft:hay_block",
 	"growModifier": 1.0,
 	"categories": ["farm"]
     }
@@ -134,6 +154,7 @@ As an example of how to add your own environment I will use an already supported
 Where:
 
 * **type** - it represents the type of the recipe, leave it as "cagedmobs:env_data" to add new environment.
+* **conditions** - used by Forge. Only thing that needs to be changed is the **modid** inside it. Replace it with mod ID for which your environment is written.
 * **input** - it represents which item needs to be right clicked with on the cage to set up this environment. In our farm example, player needs to right click the cage with a hay block.
 * **render** - specifies which block the cage needs to render on the floor of the cage.
 * **growModifier** - modifies the growth rate of entities in the cage with this environment (1.0 by default). Bigger number = faster growth.
