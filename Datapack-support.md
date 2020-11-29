@@ -5,6 +5,7 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
     * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
+    * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support/_edit#adding-new-loot-to-existing-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 
 
@@ -127,6 +128,42 @@ The same goes for the **Arrow Upgrade**, add a field **needsArrow** with true va
 	]
 	
     }
+
+### Adding new loot to existing entities:
+In some cases you don't want to add a whole new entity, but instead you just want to add a new loot to already existing one.
+It is also really easy to do it. Create a json recipe file of type cagedmobs:additional_loot_data. Here is an example, it adds a tallow item from quark as a drop to already exisiting pig recipe:
+
+    {
+	"type": "cagedmobs:additional_loot_data",
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "quark"
+		}
+	],
+	"entity": "minecraft:pig",
+	"results": [
+		{
+			"chance": 0.4,
+			"output": {
+				"item": "quark:tallow"
+			},
+			"minAmount": 1,
+			"maxAmount": 3
+		}
+	]
+
+    }
+
+Where:
+
+* **type** - it represents the type of the recipe, leave it as "cagedmobs:additional_loot_data".
+
+* **conditions** - used by Forge. Only thing that needs to be changed is the **modid** inside it. Replace it with ID of the mod from which the entity is from. You can also add multiple conditions, in case where you want to add an drop from one mod to entity from another mod.
+
+* **entity** - it shows the registry key path for entity. First part before the colon is a mod id and the second part is entities registry key. In our example "minecraft:pig", "minecraft" is a mod id for vanilla minecraft and "pig" is a registry key for entities registry.
+
+* **results** - is a list of drops, which will be added to already existing entity. Here we add a one new drop: tallow from quark with a 40% chance of dropping with quantity from 1 to 3. You can also use cage upgrades here, as described in section above.
 
 
 # **Environments**
