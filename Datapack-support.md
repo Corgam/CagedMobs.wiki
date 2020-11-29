@@ -5,7 +5,7 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
     * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
-    * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support/_edit#adding-new-loot-to-existing-entities)
+    * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 
 
