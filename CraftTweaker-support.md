@@ -5,10 +5,9 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 
 ***
 
-* [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
-    * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
-    * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
-* [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
+* [Entities](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#entities)
+* [Additional Loot](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#additional-loot)
+* [Environments](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#environments)
 
 
 # **Entities**
