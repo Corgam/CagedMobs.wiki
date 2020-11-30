@@ -12,19 +12,86 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 
 # **Entities**
 ***
-First of all, you will need a entities manager, import it into your script:
+First of all, you will need a entity manager. You can import it into your script with lines below:
 
 
     import mods.cagedmobs.Entity;
     val entities = <recipetype:cagedmobs:mob_data>;
 
 ### Adding new entity:
-If you want to create a new entity recipe, you can use the **create** methode. The methode will return an Entity value, which you can later use to further modify it.
+If you want to create a new entity recipe, you can use the **create** methode. The methode will return an **Entity value**, which you can later use to further modify it.
+
+
+    // Simple entity with only one environment:  create(id, entityType, growTicks, tier, environment)
+    val better_pig = entities.create("exampleDatapack:betterpig",<entitytype:minecraft:pig>, 1200, 1, "farm");
+
+    // Simple entity with more environments:  create(id, entityType, growTicks, tier, environments list)
+    val water_chicken = entities.create("exampleDatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, 1, ["farm","water"]);
+
+These two entities do not yet have any drops, you need to add them later.
 
 ### Modifying existing entities:
 
+If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** methode.
+
+    val cow = entities.getEntity("cagedmobs:mobs/chicken");
+
+Environments:
+
+    // Remove an old environment: removeEnvironment(environmentString);
+    cow.removeEnvironment("farm");
+    // Remove all environments: clearEnvironments();
+    cow.clearEnvironments();
+    // Add a new environment: addEnvironment(environmentString);
+    cow.addEnvironment("cave");
+
+Drops:
+
+    // To remove specific drop: removeLoot(itemToRemove);
+    cow.removeLoot(<item:minecraft:leather>);
+
+    // To clear all existing drops: clearLoot();
+    cow.clearLoot();
+
+    // To add a new drop, you have several options:
+    // addLoot(item, chance) - 40% chance for dropping 1 gold ingot.
+    cow.addLoot(<item:minecraft:gold_ingot>, 0.4);
+
+    // addLoot(item, chance, minDrop, maxDrop) - 20% chance for dropping from 1 to 3 pistons
+    cow.addLoot(<item:minecraft:piston>, 0.2, 1, 3);
+
+    // Using cooking upgrade:
+    // addLoot(item, cooked_item, chance, minDrop, maxDrop) - 30% chance for dropping 1 porkchop (cooked porkchop when cooking upgrade is applied)
+    cow.addLoot(<item:minecraft:porkchop>,<item:minecraft:cooked_porkchop>, 0.3, 1, 1);
+
+    // Using lightning or/and arrow upgrades
+    // addLoot(item, chance, minDrop, maxDrop, ifLightning, ifArrow) - 10% chance for dropping 1 creeper head, when lightning upgrade is applied
+    cow.addLoot(<item:minecraft:creeper_head>, 0.1, 1, 1, true, false);
+
+    // Using all upgrades + color
+    // To disable cooking upgrade use <item:minecraft:air> instead of a normal item.
+    // Color argument is used for mobs that use "Color" nbt tag, currently only sheep use it. Set it to -1 for other mobs.
+    // addLoot(item, cooked_item, chance, minDrop, maxDrop, ifLightning, ifArrow, color) - 80% chance for dropping from 1 to 3 papers, without any upgrades
+    cow.addLoot(<item:minecraft:paper>,<item:minecraft:air>, 0.8, 1, 3, false, false, -1);
+
+Growth ticks:
+
+    // To change grow ticks: setGrowthTicks(numberOfTicks)
+    cow.setGrowthTicks(1800);
+
+Entity Type:
+
+    // To change the entity type: setEntityType(entityType)
+    cow.setEntityType(<entitytype:minecraft:chicken>);
+
+Tier:
+
+    // To change required tier (1,2 or 3)
+    cow.setTier(2);
+
 # **Additional Loot**
 ***
+CagedMobs has also a recipe type for adding a new drop to existing entity. While it's not really useful with CraftTweaker, you can still create new one or modify old one if you want to.
 
 # **Environments**
 ***
