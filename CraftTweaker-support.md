@@ -135,7 +135,7 @@ Then you can either create a new environment or modify an old one:
     // New environment with multiple tags:
     val home = envs.create("exampleDatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
 
-    // Get old environment:
+    // Get an old environment:
     val farm = getEnvironment("cagedmobs:envs/farm");
 ```
 Both ways will give you an **Environment value**, which you can use to do further changes.
