@@ -1,4 +1,3 @@
-# WORK IN PROGRESS
 With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) by Jaredlll08 without much work you can add new recipes or modify already existing ones. Here is a link to [CraftTweaker's wiki](https://docs.blamejared.com/) if you want learn more about it.
 
 
@@ -7,18 +6,23 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 ***
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#entities)
+    * [Importing the manager]()
     * [Adding new entity](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#adding-new-entity)
     * [Modifying existing entities](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#modifying-existing-entities)
 * [Additional Loot](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#additional-loot)
+    * [Importing the manager]()
     * [Getting the additional loot value](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#getting-the-additional-loot-value)
     * [Modifying the additional loot](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#modifying-the-additional-loot)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#environments)
+    * [Importing the manager]()
     * [Getting the environment value](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#getting-the-environment-value)
     * [Modifying the environment](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#modifying-the-environment)
 
 
 # **Entities**
 ***
+
+### Importing the manager:
 First of all, you will need a entity manager. You can import it into your script with lines below:
 
 ```css
@@ -102,6 +106,8 @@ Tier:
 ***
 CagedMobs has also a recipe type for adding a new drop to existing entity. While it's not really useful with CraftTweaker, you can still create new one or modify old one if you want to.
 
+### Importing the manager:
+
 As previously, first you need to import the manager:
 ```css
     import mods.cagedmobs.CTAdditionalLoot;
@@ -122,6 +128,8 @@ When you have the **additionalLoot value** you can modify its drops and entity t
 # **Environments**
 ***
 Entities cannot live without environments. With CraftTweaker it's really simple to add them too.
+
+### Importing the manager:
 
 As always you need to import the manager:
 
