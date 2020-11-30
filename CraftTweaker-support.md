@@ -47,7 +47,7 @@ These two entities do not yet have any drops, you need to add them later.
 
 If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** methode.
 ```css
-    val cow = entities.getEntity("cagedmobs:mobs/chicken");
+    val cow = entities.getEntity("cagedmobs:mobs/cow");
 ```
 Environments:
 ```css
