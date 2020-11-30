@@ -96,5 +96,53 @@ Tier:
 ***
 CagedMobs has also a recipe type for adding a new drop to existing entity. While it's not really useful with CraftTweaker, you can still create new one or modify old one if you want to.
 
+As previously, first you need to import the manager:
+```css
+    import mods.cagedmobs.CTAdditionalLoot;
+    val additionalLoots = <recipetype:cagedmobs:additional_loot_data>;
+```
+
+With it you can add a new additionalLoot recipe (it won't have any items yet, you need to add them later):
+```css
+    val leather = additionalLoots .create("exampleDatapack:leatherFromPig",<entitytype:minecraft:pig>);
+```
+or you can get one of the already existing ones with **getAdditionalLoot(id)** methode:
+```css
+    val rose = entities.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
+```
+When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes.
+
 # **Environments**
 ***
+Entities cannot live without environments. With CraftTweaker it's really simple to add them too.
+
+As always you need to import the manager:
+
+```css
+    import mods.cagedmobs.Environment;
+    val envs = <recipetype:cagedmobs:env_data>;
+```
+
+Then you can either create a new one or modify an old one:
+
+### Getting the environment value:
+
+```css
+    // New environment with one tag:  create(id, inputItem, renderBlock, growthModifier, tags)
+    val forest = envs.create("exampleDatapack:forest",<item:minecraft:grass_block>, <blockstate:minecraft:grass_block>, 1.0, ["forest"]);
+
+    // New environment with multiple tags:
+    val home = envs.create("exampleDatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
+
+    // Get old environment:
+    val farm = getEnvironment("cagedmobs:envs/farm");
+```
+Both ways will give you an **Environment value**, which you can use to modify the environment:
+
+### Modifying the environment:
+
+When you have an **environment value** you can use several methodes:
+
+```css
+
+```
