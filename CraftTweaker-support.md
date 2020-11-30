@@ -101,7 +101,7 @@ As previously, first you need to import the manager:
     import mods.cagedmobs.CTAdditionalLoot;
     val additionalLoots = <recipetype:cagedmobs:additional_loot_data>;
 ```
-
+### Getting the additional loot value:
 With it you can add a new additionalLoot recipe (it won't have any items yet, you need to add them later):
 ```css
     val leather = additionalLoots .create("exampleDatapack:leatherFromPig",<entitytype:minecraft:pig>);
@@ -110,6 +110,7 @@ or you can get one of the already existing ones with **getAdditionalLoot(id)** m
 ```css
     val rose = entities.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
+### Modifying the additional loot:
 When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes.
 
 # **Environments**
@@ -144,6 +145,27 @@ Both ways will give you an **Environment value**, which you can use to do furthe
 
 With your **environment value** you can use several methodes:
 
+Categories:
 ```css
-
+// To remove just one category (tag):
+home.removeCategory("home");
+// To clear all categories (tags):
+home.clearCategories();
+// To add a new category (tag):
+home.addCategory("building");
+```
+Input item:
+```css
+// To change the input item:
+home.setInputItem(<item:minecraft:spruce_planks>);
+```
+Display block:
+```css
+// To change the displayed block:
+home.setDisplay(<blockstate:minecraft:birch_planks>);
+```
+Growth modifier:
+```css
+// To change the growth modifier (1.5 equals 150% of normal speed)
+home.setGrowthModifier(1.5);
 ```
