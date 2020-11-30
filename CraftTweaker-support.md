@@ -6,15 +6,15 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 ***
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#entities)
-    * [Importing the manager]()
+    * [Importing the manager](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#importing-the-manager)
     * [Adding new entity](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#adding-new-entity)
     * [Modifying existing entities](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#modifying-existing-entities)
 * [Additional Loot](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#additional-loot)
-    * [Importing the manager]()
+    * [Importing the manager](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#importing-the-manager-1)
     * [Getting the additional loot value](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#getting-the-additional-loot-value)
     * [Modifying the additional loot](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#modifying-the-additional-loot)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#environments)
-    * [Importing the manager]()
+    * [Importing the manager](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#importing-the-manager-2)
     * [Getting the environment value](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#getting-the-environment-value)
     * [Modifying the environment](https://github.com/Corgam/CagedMobs/wiki/CraftTweaker-support#modifying-the-environment)
 
