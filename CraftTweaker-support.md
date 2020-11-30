@@ -123,9 +123,10 @@ As always you need to import the manager:
     val envs = <recipetype:cagedmobs:env_data>;
 ```
 
-Then you can either create a new one or modify an old one:
-
 ### Getting the environment value:
+
+Then you can either create a new environment or modify an old one:
+
 
 ```css
     // New environment with one tag:  create(id, inputItem, renderBlock, growthModifier, tags)
