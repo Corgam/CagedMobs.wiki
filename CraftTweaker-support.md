@@ -138,11 +138,11 @@ Then you can either create a new environment or modify an old one:
     // Get old environment:
     val farm = getEnvironment("cagedmobs:envs/farm");
 ```
-Both ways will give you an **Environment value**, which you can use to modify the environment:
+Both ways will give you an **Environment value**, which you can use to do further changes.
 
 ### Modifying the environment:
 
-When you have an **environment value** you can use several methodes:
+With your **environment value** you can use several methodes:
 
 ```css
 
