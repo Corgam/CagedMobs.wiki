@@ -110,7 +110,7 @@ CagedMobs has also a recipe type for adding a new drop to existing entity. While
 
 As previously, first you need to import the manager:
 ```css
-    import mods.cagedmobs.CTAdditionalLoot;
+    import mods.cagedmobs.AdditionalLoot;
     val additionalLoots = <recipetype:cagedmobs:additional_loot_data>;
 ```
 ### Getting the additional loot value:
