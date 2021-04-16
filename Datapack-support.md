@@ -275,3 +275,6 @@ Just keep in mind, there might be better ways to do it. I recommend to look it u
     `data\cagedmobs\recipes`
 
 7. In recipes folder you can put your JSON files containing new entities, environments or additional loot. Another option is to subdivide the recipes folder into more folders, for example one for entites, one for environments and put JSON files inside of them.
+
+In addition, here is a link from official Minecraft wiki about datapacks:
+https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack
