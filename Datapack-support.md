@@ -6,7 +6,7 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
     * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
     * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
-    * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement)
+    * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement-for-aquatic-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 * [Creating your own datapack](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#creating-your-own-datapack)
 
