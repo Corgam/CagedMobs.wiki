@@ -7,6 +7,7 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
     * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
     * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
+* [Creating your own datapack](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#creating-your-own-datapack)
 
 
 # **Entities**
@@ -196,3 +197,38 @@ Where:
 * **render** - specifies which block the cage needs to render on the floor of the cage.
 * **growModifier** - modifies the growth rate of entities in the cage with this environment (1.0 by default). Bigger number = faster growth.
 * **categories** - is a list of strings, which contains all the environments categories that the entity can live in. In other words, each entity recipe has a **environments** list, that specifies which environments an entity can live in.
+
+# **Creating your own datapack**
+***
+
+If you want to experiment with creating your own datapacks you can find a lot of content on the Internet about it, but for people that want to just start creating them straight away, here is a short (non-comprehensive) description on how to do it.
+Just keep in mind, there might be better ways to do it. I recommend to look it up first for yourself.
+
+1. First go to your Minecraft folder if you are on singleplayer and to your server folder if you want to create a datapack for a multiplayer server.
+
+2. Next, find your saves folder and inside of it find the folder for the world you want the datapack to work in. (For multiplayer just find the world folder).
+
+3. Go to your datapacks folder and create inside of it a new folder with your datapack's name. 
+
+    Here is how the file path should look like on singleplayer:
+    `<Path to your Minecraft folder>\saves\<Your world folder>\datapacks\<Folder with your datapack's name>`
+
+    And here is how it should look in multiplayer:
+    `<Path to your server folder>\<Your world folder>\datapacks\<Folder with your datapack's name>`
+
+4. Inside your datapack's folder create a new file and a new folder. The file should be called "pack.mcmeta" and the folder should be called "data".
+
+5. Inside the pack.mcmeta file write:
+```
+    {
+	"pack":{
+		"pack_format": 1,
+		"description": "Your datapack's description."
+	}
+    }
+```
+6. Inside the "data" folder, create "cagedmobs" folder and in it create a "recipes" folder. You should have something like this:
+
+    `data\cagedmobs\recipes`
+
+7. In recipes folder you can put your JSON files containing new entities, environments or additional loot. Another option is to subdivide the recipes folder into more folders, for example one for entites, one for environments and put JSON files inside of them.
