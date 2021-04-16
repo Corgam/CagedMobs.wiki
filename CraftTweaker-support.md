@@ -102,6 +102,11 @@ Tier:
     // To change required tier (1,2 or 3)
     cow.setTier(2);
 ```
+Waterlogging requirement:
+```css
+    // To change that cow requires a waterlogged cage
+    cow.setIfRequiresWater(true);
+```
 # **Additional Loot**
 ***
 CagedMobs has also a recipe type for adding a new drop to existing entity. While it's not really useful with CraftTweaker, you can still create new one or modify old one if you want to.
