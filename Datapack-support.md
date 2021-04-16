@@ -6,6 +6,7 @@ Caged Mobs uses vanilla data pack system, with predefined json files to add all 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
     * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
     * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
+    * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 * [Creating your own datapack](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#creating-your-own-datapack)
 
@@ -166,6 +167,48 @@ Where:
 
 * **results** - is a list of drops, which will be added to already existing entity. Here we add a one new drop: tallow from quark with a 40% chance of dropping with quantity from 1 to 3. You can also use cage upgrades here, as described in section above.
 
+### Waterlogged cage requirement for aquatic entities
+
+In the new version of Caged Mobs cages can be now waterlogged and all aquatic entities require a waterlogged caged to grow. If you want to add a custom entity that also requires a waterlogged cage, you can just simply add a "requiresWater" value set to true to the JSON file, as in the vanilla Cod example below:
+
+```
+{
+	"type": "cagedmobs:mob_data",
+	"conditions": [
+		{
+			"type": "forge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
+	"entity": "minecraft:cod",
+	"samplerTier": 1,
+	"environments": ["sand"],
+	"growTicks": 1200,
+	"requiresWater": true,
+	"results": [
+		{
+			"chance": 0.7,
+				"output": {
+					"item": "minecraft:cod"
+				},
+				"output_cooked": {
+					"item": "minecraft:cooked_cod"
+				},
+				"minAmount": 1,
+				"maxAmount": 1
+		},
+		{
+			"chance": 0.05,
+				"output": {
+					"item": "minecraft:bone_meal"
+				},
+				"minAmount": 1,
+				"maxAmount": 1
+		}
+	]
+	
+}
+```
 
 # **Environments**
 ***
