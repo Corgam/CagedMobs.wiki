@@ -33,13 +33,13 @@ First of all, you will need a entity manager. You can import it into your script
 ### Adding new entity:
 If you want to create a new entity recipe, you can use the **create** methode. The methode will return an **Entity value**, which you can later use to further modify it. (The id string cannot contain any capital letters)
 ```zenscript
-    //Simple entity with just one environment:  create(id, entityType, growTicks, tier, environment).
+    //Simple entity with just one environment:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environment).
     //The id string cannot contain any capital letters.
-    val better_pig = entities.create("exampledatapack:betterpig",<entitytype:minecraft:pig>, 1200, 1, "farm");
+    val better_pig = entities.create("exampledatapack:betterpig",<entitytype:minecraft:pig>, 1200, false, 1, "farm");
 
-    // Simple entity with more environments:  create(id, entityType, growTicks, tier, environments list)
+    // Simple entity with more environments:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environments list)
     // The id string cannot contain any capital letters.
-    val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, 1, ["farm","water"]);
+    val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, false, 1, ["farm","water"]);
 ```
 
 
