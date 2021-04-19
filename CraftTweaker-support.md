@@ -26,7 +26,7 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 First of all, you will need a entity manager. You can import it into your script with lines below:
 
 ```css
-    import mods.cagedmobs.Entity;
+    import mods.cagedmobs.EntitiesManager;
     val entities = <recipetype:cagedmobs:mob_data>;
 ```
 
@@ -34,10 +34,10 @@ First of all, you will need a entity manager. You can import it into your script
 If you want to create a new entity recipe, you can use the **create** methode. The methode will return an **Entity value**, which you can later use to further modify it.
 ```css
     // Simple entity with just one environment:  create(id, entityType, growTicks, tier, environment)
-    val better_pig = entities.create("exampleDatapack:betterpig",<entitytype:minecraft:pig>, 1200, 1, "farm");
+    val better_pig = entities.create("exampledatapack:betterpig",<entitytype:minecraft:pig>, 1200, 1, "farm");
 
     // Simple entity with more environments:  create(id, entityType, growTicks, tier, environments list)
-    val water_chicken = entities.create("exampleDatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, 1, ["farm","water"]);
+    val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, 1, ["farm","water"]);
 ```
 
 
@@ -115,20 +115,20 @@ CagedMobs has also a recipe type for adding a new drop to existing entity. While
 
 As previously, first you need to import the manager:
 ```css
-    import mods.cagedmobs.AdditionalLoot;
+    import mods.cagedmobs.AdditionalLootsManager;
     val additionalLoots = <recipetype:cagedmobs:additional_loot_data>;
 ```
 ### Getting the additional loot value:
 With it you can add a new additionalLoot recipe (it won't have any items yet, you need to add them later):
 ```css
-    val leather = additionalLoots .create("exampleDatapack:leatherFromPig",<entitytype:minecraft:pig>);
+    val leather = additionalLoots.create("exampledatapack:leatherfrompig",<entitytype:minecraft:pig>);
 ```
 or you can get one of the already existing ones with **getAdditionalLoot(id)** methode:
 ```css
     val rose = entities.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
 ### Modifying the additional loot:
-When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes.
+When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes (with functions: addLoot(), clearLoot(), removeLoot() and setEntityType()).
 
 # **Environments**
 ***
@@ -139,7 +139,7 @@ Entities cannot live without environments. With CraftTweaker it's really simple 
 As always you need to import the manager:
 
 ```css
-    import mods.cagedmobs.Environment;
+    import mods.cagedmobs.EnvironmentsManager;
     val envs = <recipetype:cagedmobs:env_data>;
 ```
 
@@ -150,10 +150,10 @@ Then you can either create a new environment or modify an old one:
 
 ```css
     // New environment with one tag:  create(id, inputItem, renderBlock, growthModifier, tags)
-    val forest = envs.create("exampleDatapack:forest",<item:minecraft:grass_block>, <blockstate:minecraft:grass_block>, 1.0, ["forest"]);
+    val forest = envs.create("exampledatapack:forest",<item:minecraft:grass_block>, <blockstate:minecraft:grass_block>, 1.0, ["forest"]);
 
     // New environment with multiple tags:
-    val home = envs.create("exampleDatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
+    val home = envs.create("exampledatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
 
     // Get an old environment:
     val farm = envs.getEnvironment("cagedmobs:envs/farm");
