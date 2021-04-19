@@ -39,7 +39,7 @@ If you want to create a new entity recipe, you can use the **create** methode. T
 
     // Simple entity with more environments:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environments list)
     // The id string cannot contain any capital letters.
-    val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, false, 1, ["farm","water"]);
+    val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, true, 1, ["farm","sand"]);
 ```
 
 
