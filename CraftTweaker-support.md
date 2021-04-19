@@ -25,18 +25,20 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 ### Importing the manager:
 First of all, you will need a entity manager. You can import it into your script with lines below:
 
-```css
+```zenscript
     import mods.cagedmobs.EntitiesManager;
     val entities = <recipetype:cagedmobs:mob_data>;
 ```
 
 ### Adding new entity:
-If you want to create a new entity recipe, you can use the **create** methode. The methode will return an **Entity value**, which you can later use to further modify it.
-```css
-    // Simple entity with just one environment:  create(id, entityType, growTicks, tier, environment)
+If you want to create a new entity recipe, you can use the **create** methode. The methode will return an **Entity value**, which you can later use to further modify it. (The id string cannot contain any capital letters)
+```zenscript
+    //Simple entity with just one environment:  create(id, entityType, growTicks, tier, environment).
+    //The id string cannot contain any capital letters.
     val better_pig = entities.create("exampledatapack:betterpig",<entitytype:minecraft:pig>, 1200, 1, "farm");
 
     // Simple entity with more environments:  create(id, entityType, growTicks, tier, environments list)
+    // The id string cannot contain any capital letters.
     val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, 1, ["farm","water"]);
 ```
 
@@ -46,11 +48,11 @@ These two entities do not yet have any drops, you need to add them later.
 ### Modifying existing entities:
 
 If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** methode.
-```css
+```zenscript
     val cow = entities.getEntity("cagedmobs:mobs/cow");
 ```
 Environments:
-```css
+```zenscript
     // Remove an old environment: removeEnvironment(environmentString);
     cow.removeEnvironment("farm");
     // Remove all environments: clearEnvironments();
@@ -59,7 +61,7 @@ Environments:
     cow.addEnvironment("cave");
 ```
 Drops:
-```css
+```zenscript
     // To remove specific drop: removeLoot(itemToRemove);
     cow.removeLoot(<item:minecraft:leather>);
 
@@ -88,22 +90,22 @@ Drops:
     cow.addLoot(<item:minecraft:paper>,<item:minecraft:air>, 0.8, 1, 3, false, false, -1);
 ```
 Growth ticks:
-```css
+```zenscript
     // To change grow ticks: setGrowthTicks(numberOfTicks)
     cow.setGrowthTicks(1800);
 ```
 Entity Type:
-```css
+```zenscript
     // To change the entity type: setEntityType(entityType)
     cow.setEntityType(<entitytype:minecraft:chicken>);
 ```
 Tier:
-```css
+```zenscript
     // To change required tier (1,2 or 3)
     cow.setTier(2);
 ```
 Waterlogging requirement:
-```css
+```zenscript
     // To change that cow requires a waterlogged cage
     cow.setIfRequiresWater(true);
 ```
@@ -114,17 +116,19 @@ CagedMobs has also a recipe type for adding a new drop to existing entity. While
 ### Importing the manager:
 
 As previously, first you need to import the manager:
-```css
+```zenscript
     import mods.cagedmobs.AdditionalLootsManager;
     val additionalLoots = <recipetype:cagedmobs:additional_loot_data>;
 ```
 ### Getting the additional loot value:
 With it you can add a new additionalLoot recipe (it won't have any items yet, you need to add them later):
-```css
+```zenscript
+    // New additional loot:  create(id, entityType).
+    // The id string cannot contain any capital letters.
     val leather = additionalLoots.create("exampledatapack:leatherfrompig",<entitytype:minecraft:pig>);
 ```
 or you can get one of the already existing ones with **getAdditionalLoot(id)** methode:
-```css
+```zenscript
     val rose = entities.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
 ### Modifying the additional loot:
@@ -138,7 +142,7 @@ Entities cannot live without environments. With CraftTweaker it's really simple 
 
 As always you need to import the manager:
 
-```css
+```zenscript
     import mods.cagedmobs.EnvironmentsManager;
     val envs = <recipetype:cagedmobs:env_data>;
 ```
@@ -148,11 +152,13 @@ As always you need to import the manager:
 Then you can either create a new environment or modify an old one:
 
 
-```css
+```zenscript
     // New environment with one tag:  create(id, inputItem, renderBlock, growthModifier, tags)
+    //The id string cannot contain any capital letters.
     val forest = envs.create("exampledatapack:forest",<item:minecraft:grass_block>, <blockstate:minecraft:grass_block>, 1.0, ["forest"]);
 
     // New environment with multiple tags:
+    //The id string cannot contain any capital letters.
     val home = envs.create("exampledatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
 
     // Get an old environment:
@@ -165,7 +171,7 @@ Both ways will give you an **Environment value**, which you can use to do furthe
 With your **environment value** you can use several methodes:
 
 Categories:
-```css
+```zenscript
 // To remove just one category (tag):
 home.removeCategory("home");
 // To clear all categories (tags):
@@ -174,17 +180,17 @@ home.clearCategories();
 home.addCategory("building");
 ```
 Input item:
-```css
+```zenscript
 // To change the input item:
 home.setInputItem(<item:minecraft:spruce_planks>);
 ```
 Display block:
-```css
+```zenscript
 // To change the displayed block:
 home.setDisplay(<blockstate:minecraft:birch_planks>);
 ```
 Growth modifier:
-```css
+```zenscript
 // To change the growth modifier (1.5 equals 150% of normal speed)
 home.setGrowthModifier(1.5);
 ```
