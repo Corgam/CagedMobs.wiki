@@ -129,7 +129,7 @@ With it you can add a new additionalLoot recipe (it won't have any items yet, yo
 ```
 or you can get one of the already existing ones with **getAdditionalLoot(id)** methode:
 ```zenscript
-    val rose = entities.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
+    val rose = additionalLoots.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
 ### Modifying the additional loot:
 When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes (with functions: addLoot(), clearLoot(), removeLoot() and setEntityType()).
