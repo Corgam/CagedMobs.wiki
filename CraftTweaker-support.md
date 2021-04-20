@@ -23,7 +23,7 @@ With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/
 ***
 
 ### Importing the manager:
-First of all, you will need a entity manager. You can import it into your script with lines below:
+First of all, you will need an entity manager. You can import it into your script with lines below:
 
 ```zenscript
     import mods.cagedmobs.EntitiesManager;
@@ -31,14 +31,14 @@ First of all, you will need a entity manager. You can import it into your script
 ```
 
 ### Adding new entity:
-If you want to create a new entity recipe, you can use the **create** methode. The methode will return an **Entity value**, which you can later use to further modify it. (The id string cannot contain any capital letters)
+If you want to create a new entity recipe, you can use the **create** method. The method will return an **Entity value**, which you can later use to further modify it. (The id string cannot contain any capital letters)
 ```zenscript
     //Simple entity with just one environment:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environment).
-    //The id string cannot contain any capital letters.
+    //The id string cannot contain any capital letters or spaces.
     val better_pig = entities.create("exampledatapack:betterpig",<entitytype:minecraft:pig>, 1200, false, 1, "farm");
 
     // Simple entity with more environments:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environments list)
-    // The id string cannot contain any capital letters.
+    // The id string cannot contain any capital letters or spaces.
     val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, true, 1, ["farm","sand"]);
 ```
 
@@ -47,7 +47,7 @@ These two entities do not yet have any drops, you need to add them later.
 
 ### Modifying existing entities:
 
-If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** methode.
+If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** method.
 ```zenscript
     val cow = entities.getEntity("cagedmobs:mobs/cow");
 ```
@@ -111,11 +111,11 @@ Waterlogging requirement:
 ```
 # **Additional Loot**
 ***
-CagedMobs has also a recipe type for adding a new drop to existing entity. While it's not really useful with CraftTweaker, you can still create new one or modify old one if you want to.
+CagedMobs has a recipe type for adding a new drop to an existing entity. While it's not really useful with CraftTweaker, you can still create a new one or modify an old one if you want to.
 
 ### Importing the manager:
 
-As previously, first you need to import the manager:
+As previously mentioned, first you need to import the manager:
 ```zenscript
     import mods.cagedmobs.AdditionalLootsManager;
     val additionalLoots = <recipetype:cagedmobs:additional_loot_data>;
@@ -124,10 +124,10 @@ As previously, first you need to import the manager:
 With it you can add a new additionalLoot recipe (it won't have any items yet, you need to add them later):
 ```zenscript
     // New additional loot:  create(id, entityType).
-    // The id string cannot contain any capital letters.
+    // The id string cannot contain any capital letters or spaces.
     val leather = additionalLoots.create("exampledatapack:leatherfrompig",<entitytype:minecraft:pig>);
 ```
-or you can get one of the already existing ones with **getAdditionalLoot(id)** methode:
+or you can get one of the already existing ones with the **getAdditionalLoot(id)** method:
 ```zenscript
     val rose = additionalLoots.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
@@ -154,11 +154,11 @@ Then you can either create a new environment or modify an old one:
 
 ```zenscript
     // New environment with one tag:  create(id, inputItem, renderBlock, growthModifier, tags)
-    //The id string cannot contain any capital letters.
+    //The id string cannot contain any capital letters or spaces.
     val forest = envs.create("exampledatapack:forest",<item:minecraft:grass_block>, <blockstate:minecraft:grass_block>, 1.0, ["forest"]);
 
     // New environment with multiple tags:
-    //The id string cannot contain any capital letters.
+    //The id string cannot contain any capital letters or spaces.
     val home = envs.create("exampledatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
 
     // Get an old environment:
@@ -168,7 +168,7 @@ Both ways will give you an **Environment value**, which you can use to do furthe
 
 ### Modifying the environment:
 
-With your **environment value** you can use several methodes:
+With your **environment value** you can use several methods:
 
 Categories:
 ```zenscript
