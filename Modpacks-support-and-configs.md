@@ -4,18 +4,18 @@ Some people might say that Caged Mobs mod is too overpowered. Luckly one of the 
 
 ***
 
-* [Server Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-%28Configs%29#server-config)
-    * [Disable hopping cages]()
-    * [Entities blacklist]()
-    * [Entities whitelist]()
-    * [Item drops blacklist]()
-    * [Item drops whitelist]()
-    * [Need more control?]()
-* [Client Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-%28Configs%29#client-config)
-    * [Disable environment rendering]()
-    * [Disable entities rendering]()
-    * [Disable growth rendering]()
-    * [Disable upgrades' particles]()
+* [Server Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#server-config)
+    * [Disable hopping cages](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-hopping-cages)
+    * [Entities blacklist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-blacklist)
+    * [Entities whitelist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-whitelist)
+    * [Item drops blacklist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#item-drops-blacklist)
+    * [Item drops whitelist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#item-drops-whitelist)
+    * [Need more control?](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#need-more-control)
+* [Client Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#client-config)
+    * [Disable environment rendering](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-environment-rendering)
+    * [Disable entities rendering](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-entities-rendering)
+    * [Disable growth rendering](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-growth-rendering)
+    * [Disable upgrades' particles](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-upgrades-particles)
 
 # **Server Config**
 
