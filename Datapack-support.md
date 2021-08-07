@@ -265,16 +265,18 @@ Just keep in mind, there might be better ways to do it. I recommend to look it u
 ```
     {
 	"pack":{
-		"pack_format": 1,
+		"pack_format": 6,
 		"description": "Your datapack's description."
 	}
     }
 ```
+For versions of Minecraft 1.17 and above, change the pack_format field to value 7.
+
 6. Inside the "data" folder, create "cagedmobs" folder and in it create a "recipes" folder. You should have something like this:
 
     `data\cagedmobs\recipes`
 
-7. In recipes folder you can put your JSON files containing new entities, environments or additional loot. Another option is to subdivide the recipes folder into more folders, for example one for entites, one for environments and put JSON files inside of them.
+7. In recipes folder you can put your JSON files containing new entities, environments or additional loot. Another option is to subdivide the recipes folder into more folders, for example one for entites, one for environments and put JSON files inside of them (the names of the JSON files SHOULD NOT contain any capital letters!).
 
 In addition, here is a link from official Minecraft wiki about datapacks:
 https://minecraft.fandom.com/wiki/Tutorials/Installing_a_data_pack
