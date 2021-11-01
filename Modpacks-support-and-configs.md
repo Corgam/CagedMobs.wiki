@@ -1,4 +1,4 @@
-Some people might say that Caged Mobs mod is too overpowered. Luckly one of the Caged Mobs' feature comes to rescue. To solve that problem, we just need to change some configs options. By doing so, modpack authors can play with the capabilities of the mod: whitelist or blacklist entities from use and items from being produced. For people with not enough RAM, Client Config can help to reduce lag.
+Some people might say that the Caged Mobs mod is too overpowered. Luckily one of the Caged Mobs' features comes to the rescue. To solve that problem, we just need to change some configs options. By doing so, modpack authors can play with the capabilities of the mod: whitelist or blacklist entities from use and items from being produced. For people with not enough RAM, Client Config can help to reduce lag.
 
 # **Table of Contents**
 
@@ -6,7 +6,7 @@ Some people might say that Caged Mobs mod is too overpowered. Luckly one of the 
 
 * [Server Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#server-config)
     * [Disable hopping cages](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-hopping-cages)
-    * [Single-use samplers](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#singe-use-samplers)
+    * [Single-use samplers](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#single-use-samplers)
     * [Cages speed](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#cages-speed)
     * [Entities blacklist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-blacklist)
     * [Entities whitelist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-whitelist)
@@ -37,9 +37,9 @@ Some people might say that Caged Mobs mod is too overpowered. Luckly one of the 
 
 ### Entities blacklist
 
-`entitiesList` is a list of strings in a `modid:name` format, by default it's empty. To blacklist a mob put it's modid:name inside the list. Players will not be able to put entities from this list into cages nor sample them. To switch this list into a whitelist, set the `entitiesListInWhitelistMode` value to `true`.
+`entitiesList` is a list of strings in a `modid:name` format, by default it's empty. To blacklist, a mob put its modid:name inside the list. Players will not be able to put entities from this list into cages nor sample them. To switch this list into a whitelist, set the `entitiesListInWhitelistMode` value to `true`.
 
-Example use: with `["minecraft:pig", "minecraft:cow","minecraft:rabbit"]` as a value of `entitiesList`, vanilla pig, cow and rabbit will be blacklisted and players will not be able to sample them and put inside the cages.
+Example use: with `["minecraft:pig", "minecraft:cow","minecraft:rabbit"]` as a value of `entitiesList`, vanilla pig, cow, and rabbit will be blacklisted and players will not be able to sample them and put inside the cages.
 
 ### Entities whitelist
 
@@ -61,7 +61,7 @@ Example use: when `itemsListInWhitelistMode` value is set to true and `itemsList
 
 ### Need more control?
 
-Are you still missing something that would make your life easier while adding Caged Mobs to your modpack? Some option or config that is missing? Write your ideas and feedback on my [Discord Server](https://discord.gg/V4ezDH45SZ)!
+Are you still missing something that would make your life easier while adding Caged Mobs to your modpack? Any option or config that is missing? Write your ideas and feedback on my [Discord Server](https://discord.gg/V4ezDH45SZ)!
 
 # **Client Config**
 
@@ -77,7 +77,7 @@ Are you still missing something that would make your life easier while adding Ca
 
 ### Disable growth rendering
 
-`disableGrowthRender` is a value, by default set to `false`. If set to `true` it disables rendering of different growth stages of entities and keeps the size of the entity inside the cage always the same (full grown). Useful for taking screenshots.
+`disableGrowthRender` is a value, by default set to `false`. If set to `true` it disables rendering of different growth stages of entities and keeps the size of the entity inside the cage always the same (full-grown). Useful for taking screenshots.
 
 ### Disable upgrades' particles
 
