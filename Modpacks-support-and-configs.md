@@ -6,6 +6,8 @@ Some people might say that Caged Mobs mod is too overpowered. Luckly one of the 
 
 * [Server Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#server-config)
     * [Disable hopping cages](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-hopping-cages)
+    * [Single-use samplers](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#singe-use-samplers)
+    * [Cages speed](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#cages-speed)
     * [Entities blacklist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-blacklist)
     * [Entities whitelist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-whitelist)
     * [Item drops blacklist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#item-drops-blacklist)
@@ -24,6 +26,14 @@ Some people might say that Caged Mobs mod is too overpowered. Luckly one of the 
 ### Disable hopping cages
 
 `hoppingCagesDisabled` is a value, by default set to `false`. If set to `true` it disables Hopping Cages' automatic harvest, making them work the same as the non-hopping variant.
+
+### Single-use samplers
+
+`singleUseSamplers` is a value, by default set to `false`. If set to `true` all samplers will become single-use, meaning they will break after one use (extracting DNA into the cage) and need to be crafted again.
+
+### Cages speed
+
+`cagesSpeed` is a double value, by default set to 1.00. It sets the speed of all cages. The bigger the value the faster the cages will work. The value needs to be in the range between 0.01 and 100.00.
 
 ### Entities blacklist
 
