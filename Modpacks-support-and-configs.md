@@ -21,6 +21,8 @@ Some people might say that the Caged Mobs mod is too overpowered. Luckily one of
 
 # **Server Config**
 
+In single player, server config file is generated in the specific world save folder.
+In the multiplayer, it is located in the configs folder.
 ***
 
 ### Disable hopping cages
