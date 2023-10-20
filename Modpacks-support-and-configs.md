@@ -12,6 +12,8 @@ Some people might say that the Caged Mobs mod is too overpowered. Luckily one of
     * [Entities whitelist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#entities-whitelist)
     * [Item drops blacklist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#item-drops-blacklist)
     * [Item drops whitelist](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#item-drops-whitelist)
+    * []()
+    * []()
     * [Need more control?](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#need-more-control)
 * [Client Config](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#client-config)
     * [Disable environment rendering](https://github.com/Corgam/CagedMobs/wiki/Modpacks-support-and-configs#disable-environment-rendering)
@@ -27,11 +29,11 @@ In the multiplayer, it is located in the configs folder.
 
 ### Disable hopping cages
 
-`hoppingCagesDisabled` is a value, by default set to `false`. If set to `true` it disables Hopping Cages' automatic harvest, making them work the same as the non-hopping variant.
+`hoppingCagesDisabled` is a boolean value, by default set to `false`. If set to `true` it disables Hopping Cages' automatic harvest, making them work the same as the non-hopping variant.
 
 ### Single-use samplers
 
-`singleUseSamplers` is a value, by default set to `false`. If set to `true` all samplers will become single-use, meaning they will break after one use (extracting DNA into the cage) and need to be crafted again.
+`singleUseSamplers` is a boolean value, by default set to `false`. If set to `true` all samplers will become single-use, meaning they will break after one use (extracting DNA into the cage) and need to be crafted again.
 
 ### Cages speed
 
@@ -45,7 +47,7 @@ Example use: with `["minecraft:pig", "minecraft:cow","minecraft:rabbit"]` as a v
 
 ### Entities whitelist
 
-`entitiesListInWhitelistMode` is a value, by default set to `false`. If set to `true` the `entitiesList` list will be treated as a whitelist (only entities inside `entitiesList` will be available to sample and imprison).
+`entitiesListInWhitelistMode` is a boolean value, by default set to `false`. If set to `true` the `entitiesList` list will be treated as a whitelist (only entities inside `entitiesList` will be available to sample and imprison).
 
 Example use: when `entitiesListInWhitelistMode` value is set to true and `entitiesList` contains `["minecraft:pig", "minecraft:chicken"]` all entities will be blacklisted except vanilla pig and chicken.
 
@@ -57,9 +59,15 @@ Example use: when `itemsList` contains `["minecraft:iron_ingot", "minecraft:gold
 
 ### Item drops whitelist
 
-`itemsListInWhitelistMode` is a value, by default set to `false`. If set to `true` the `itemsList` list will be treated as a whitelist (only items inside 'itemsList' can drop from caged mobs).
+`itemsListInWhitelistMode` is a boolean value, by default set to `false`. If set to `true` the `itemsList` list will be treated as a whitelist (only items inside 'itemsList' can drop from caged mobs).
 
 Example use: when `itemsListInWhitelistMode` value is set to true and `itemsList` contains `["minecraft:iron_ingot"]` only iron ingots could be obtained from caged entities.
+
+### Disable DNA Samplers
+`disableSamplers` is a boolean value, by default set to `false`. If set to `true`, all samplers are disabled, requiring the player to use only the spawn eggs.
+
+### Disable Spawn Eggs
+`disableSpawnEggs` is a boolean value, by default set to `false`. If set to `true`, the ability to use spawn eggs on mob cages is disabled, requiring the player to use only the samplers.
 
 ### Need more control?
 
