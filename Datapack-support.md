@@ -4,7 +4,7 @@ Caged Mobs uses a vanilla data pack system, with predefined JSON files to add al
 ***
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
-    * [Cage Upgrades](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#upgrades)
+    * [Results](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#results)
     * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
     * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement-for-aquatic-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
@@ -76,7 +76,7 @@ Where:
 
 * **growTicks** - how many ticks it will take to fully grow the entity inside the cage. Drops from our chicken can be collected after 1100 Minecraft ticks.
 
-* **results** - is a list of drops, which the entity can drop. Let's once again look at our chicken. It has 3 different items: a feather, chicken (as a meat) and an egg. Each of them has a percentage **chance** for a roll, a **minAmount** and **maxAmount** which represent the range of how many copies of a given item it will drop, and **output** representing the ItemStack object.
+* **results** - is a list of drops (loot), which the entity can drop. Let's once again look at our chicken. It has 3 different items: a feather, chicken (as a meat) and an egg. Each of them has a percentage **chance** for a roll, a **minAmount** and **maxAmount** which represent the range of how many copies of a given item it will drop, and **output** representing the ItemStack object.
 
 ### Results:
 
