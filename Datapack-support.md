@@ -4,7 +4,7 @@ Caged Mobs uses a vanilla data pack system, with predefined JSON files to add al
 ***
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
-    * [Results](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#results)
+    * [Results (loot table)](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#results)
     * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
     * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement-for-aquatic-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
@@ -17,10 +17,11 @@ Caged Mobs uses a vanilla data pack system, with predefined JSON files to add al
 Entities JSON are used to add support for an entity, so it can be sampled with a DNA Sampler and put inside a cage.
 As an example of how to add your own new entity, I will use an already-supported chicken from vanilla Minecraft:
 
+```json
     {
 	"type": "cagedmobs:mob_data",
 	"entity": "minecraft:chicken",
-    "conditions": [
+        "conditions": [
 		{
 			"type": "forge:mod_loaded",
 			"modid": "cagedmobs"
@@ -60,7 +61,7 @@ As an example of how to add your own new entity, I will use an already-supported
 	]
 	
     }
-
+```
 
 Where:
 
@@ -78,7 +79,7 @@ Where:
 
 * **results** - is a list of drops (loot), which the entity can drop. Let's once again look at our chicken. It has 3 different items: a feather, chicken (as a meat) and an egg. Each of them has a percentage **chance** for a roll, a **minAmount** and **maxAmount** which represent the range of how many copies of a given item it will drop, and **output** representing the ItemStack object.
 
-### Results:
+### Results
 
 - To implement an alternative cooked item with **Cooking Upgrade** just add **output_cooked** field as in our chicken example above.
 
@@ -86,14 +87,15 @@ Where:
 
 - The same goes for the **Arrow Upgrade**, add a field **needsArrow** with true value if you want the drop to be only available in cages with Arrow Upgrade, as in the creeper example below.
 
-- For the item to roll a random durability value when dropped add **randomDurability** with true value to a specific loot object.
+- For the item to roll a random durability value when dropped add the **randomDurability** field with true value to a specific loot object.
 
 - For the item to contain NBT data, add a **nbtName** field with the name of the NBT and a **nbtData** with the value of the NBT to a specific loot object.
 
-
+Example of a vanilla creeper:
+```json
     {
 	"type": "cagedmobs:mob_data",
-    "conditions": [
+        "conditions": [
 		{
 			"type": "forge:mod_loaded",
 			"modid": "cagedmobs"
@@ -129,16 +131,16 @@ Where:
 			},
 			"minAmount": 1,
 			"maxAmount": 1
-		},
-		{other music discs...}
+		}
 	]
-	
     }
+```
 
 ### Adding new loot to existing entities:
 In some cases, you don't want to add a whole new entity, but instead, you just want to add a new loot to an already existing one.
 It is also really easy to do it. Create a JSON recipe file of type cagedmobs:additional_loot_data. Here is an example, it adds a tallow item from Quark as a drop to an already exisiting pig recipe:
 
+```json
     {
 	"type": "cagedmobs:additional_loot_data",
 	"conditions": [
@@ -160,6 +162,7 @@ It is also really easy to do it. Create a JSON recipe file of type cagedmobs:add
 	]
 
     }
+```
 
 Where:
 
@@ -175,7 +178,7 @@ Where:
 
 In the new version of Caged Mobs, cages can be now waterlogged and all aquatic entities require a waterlogged cage to grow. If you want to add a custom entity that also requires a waterlogged cage, you can just simply add a "requiresWater" value set to true to the JSON file, as in the vanilla Cod example below:
 
-```
+```json
 {
 	"type": "cagedmobs:mob_data",
 	"conditions": [
@@ -220,6 +223,7 @@ In the new version of Caged Mobs, cages can be now waterlogged and all aquatic e
 Environments JSON are used to add a new cage environment for entities to live in.
 As an example of how to add your own environment, I will use an already supported farm environment:
 
+```json
     {
 	"type": "cagedmobs:env_data",
 	"conditions": [
@@ -235,6 +239,7 @@ As an example of how to add your own environment, I will use an already supporte
 	"growModifier": 1.0,
 	"categories": ["farm"]
     }
+```
 
 Where:
 
@@ -266,7 +271,8 @@ Just keep in mind, that there might be better ways to do it. I recommend looking
 4. Inside your datapack's folder create a new file and a new folder. The file should be called "pack.mcmeta" and the folder should be called "data".
 
 5. Inside the pack.mcmeta file write:
-```
+
+```json
     {
 	"pack":{
 		"pack_format": 6,
@@ -274,6 +280,7 @@ Just keep in mind, that there might be better ways to do it. I recommend looking
 	}
     }
 ```
+
 For versions of Minecraft 1.17 and above, change the pack_format field to value 7.
 
 6. Inside the "data" folder, create "cagedmobs" folder and in it create a "recipes" folder. You should have something like this:
