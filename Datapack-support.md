@@ -7,7 +7,7 @@ For more examples look into the `.../src/main/resources/data` folder inside this
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
     * [Results (loot table)](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#results)
-    * [Adding drops to existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
+    * [Adding or removing drops from an existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
     * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement-for-aquatic-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 * [Creating your own datapack](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#creating-your-own-datapack)
@@ -138,9 +138,9 @@ Example of a vanilla creeper:
     }
 ```
 
-### Adding new loot to existing entities:
+### Adding or removing drops from existing entities:
 In some cases, you don't want to add a whole new entity, but instead, you just want to add a new loot to an already existing one.
-It is also really easy to do it. Create a JSON recipe file of type cagedmobs:additional_loot_data. Here is an example, it adds a tallow item from Quark as a drop to an already exisiting pig recipe:
+It is also really easy to do it. Create a JSON recipe file of type cagedmobs:additional_loot_data. Here is an example, it adds a tallow item from Quark as a drop to an already existing pig recipe:
 
 ```json
     {
@@ -175,6 +175,8 @@ Where:
 * **entity** - it shows the registry key path for an entity. The first part before the colon is a mod id and the second part is the entity registry key. In our example "minecraft:pig", "minecraft" is a mod id for vanilla Minecraft, and "pig" is a registry key for the entities registry.
 
 * **results** - is a list of drops, which will be added to an already existing entity. Here we add one new drop: tallow from quark with a 40% chance of dropping with quantity from 1 to 3. You can also use cage upgrades here, as described in the section above.
+
+* **removeFromEntity** (optional) - if set to true, instead of adding new loot, the JSON file will remove loot from an already existing entity.
 
 ### Waterlogged cage requirement for aquatic entities
 
