@@ -83,10 +83,11 @@ Drops:
     // addLoot(item, chance, minDrop, maxDrop, ifLightning, ifArrow) - 10% chance for dropping 1 creeper head, when lightning upgrade is applied
     cow.addLoot(<item:minecraft:creeper_head>, 0.1, 1, 1, true, false);
 
-    // Using all upgrades + color
+    // Using all arguments
     // To disable cooking upgrade use <item:minecraft:air> instead of a normal item.
-    // Color argument is used for mobs that use "Color" nbt tag, currently only sheep use it. Set it to -1 for other mobs.
-    // addLoot(item, cooked_item, chance, minDrop, maxDrop, ifLightning, ifArrow, color) - 80% chance for dropping from 1 to 3 papers, without any upgrades
+    // Color argument is used for mobs that use the "Color" NBT tag, currently only sheep use it. Set it to -1 for other mobs.
+    // randomDurability argument sets the item durability at random when it is dropped from a cage.
+    // addLoot(item, cooked_item, chance, minDrop, maxDrop, ifLightning, ifArrow, color, randomDurability) - 80% chance for dropping from 1 to 3 papers, without any upgrades
     cow.addLoot(<item:minecraft:paper>,<item:minecraft:air>, 0.8, 1, 3, false, false, -1);
 ```
 Growth ticks:
@@ -111,7 +112,7 @@ Waterlogging requirement:
 ```
 # **Additional Loot**
 ***
-CagedMobs has a recipe type for adding a new drop to an existing entity. While it's not really useful with CraftTweaker, you can still create a new one or modify an old one if you want to.
+CagedMobs has a recipe type for adding or removing a drop from an existing entity. While it's not really useful with CraftTweaker, you can still create a new one or modify an old one if you want to.
 
 ### Importing the manager:
 
@@ -132,7 +133,9 @@ or you can get one of the already existing ones with the **getAdditionalLoot(id)
     val rose = additionalLoots.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
 ### Modifying the additional loot:
-When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes (with functions: addLoot(), clearLoot(), removeLoot() and setEntityType()).
+When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes (with functions: `addLoot()`, `clearLoot()`, `removeLoot()`, and `setEntityType()`).
+
+To change the additional loot into removing an item, use `setRemoveFromEntity(true)` function.
 
 # **Environments**
 ***
