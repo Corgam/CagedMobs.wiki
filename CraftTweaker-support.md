@@ -88,7 +88,7 @@ Drops:
     // Color argument is used for mobs that use the "Color" NBT tag, currently only sheep use it. Set it to -1 for other mobs.
     // randomDurability argument sets the item durability at random when it is dropped from a cage.
     // addLoot(item, cooked_item, chance, minDrop, maxDrop, ifLightning, ifArrow, color, randomDurability) - 80% chance for dropping from 1 to 3 papers, without any upgrades
-    cow.addLoot(<item:minecraft:paper>,<item:minecraft:air>, 0.8, 1, 3, false, false, -1);
+    cow.addLoot(<item:minecraft:paper>,<item:minecraft:air>, 0.8, 1, 3, false, false, -1, false);
 ```
 Growth ticks:
 ```zenscript
