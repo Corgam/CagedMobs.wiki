@@ -1,4 +1,4 @@
-With the use of the amazing [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) by Jaredlll08 without much work you can add new recipes or modify already existing ones. Here is a link to [CraftTweaker's wiki](https://docs.blamejared.com/) if you want learn more about it.
+With the use of the amazing Jaredlll08's [Craft Tweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) Mod, one can without much work add new recipes or modify already existing ones. More information can be found on the official [CraftTweaker's wiki](https://docs.blamejared.com/), such as where to put the scripts and which commands to run.
 
 
 # **Table of Contents**
