@@ -7,7 +7,7 @@ For more examples look into the `.../src/main/resources/data` folder inside this
 
 * [Entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#entities)
     * [Results (loot table)](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#results)
-    * [Adding or removing drops from an existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-new-loot-to-existing-entities)
+    * [Adding or removing drops from an existing entity](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#adding-or-removing-drops-from-existing-entities)
     * [Waterlogged cage requirement for aquatic entities](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#waterlogged-cage-requirement-for-aquatic-entities)
 * [Environments](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#environments)
 * [Creating your own datapack](https://github.com/Corgam/CagedMobs/wiki/Datapack-support#creating-your-own-datapack)
