@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/svNIfHi.png" alt="Caged Mobs Logo" style="align-self: center" width=600>
+
 Welcome to the CagedMobs wiki! Here you can find all the relevant information about the mod. I will update this wiki as soon as a new feature rolls out. Also do not forget to join my official [Discord server](https://discord.com/invite/V4ezDH45SZ) for discussion and to share feedback, ideas, and datapacks!
 
 - Go to `Modpacks support (Configs)` pages if you want to modify or balance CagedMobs to include it in your **modpack** or if you want to change some config values for a customized game experience.
