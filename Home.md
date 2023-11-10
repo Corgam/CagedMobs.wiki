@@ -10,13 +10,13 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
 
 - Go to `Datapack support` pages if you want to add CagedMobs support for your mod or if you want to create your own **datapack** with CagedMob's recipes.
 
-* ### For Caged Mobs version 2.0.0 and above:
+* ### For Caged Mobs 2.0.0 and above:
 
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.1%5D-Modpacks-support-and-configs)
   - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.1%5D-CraftTweaker-support)
   - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.1%5D-Datapack-support)
 
-* ### For Caged Mobs version below 2.0.0:
+* ### For Caged Mobs 1.X.X:
 
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5B1.16.5%5D-Modpacks-support-and-configs)
   - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5B1.16.5%5D-CraftTweaker-support)
