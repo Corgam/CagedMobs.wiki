@@ -24,11 +24,11 @@ If you want to create a new entity recipe, you can use the **create** method. Th
 ```zenscript
     //Simple entity with just one environment:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environment).
     //The id string cannot contain any capital letters or spaces.
-    val better_pig = entities.create("exampledatapack:betterpig",<entitytype:minecraft:pig>, 1200, false, 1, "farm");
+    val better_pig = entities.create("exampledatapack:betterpig","minecraft:pig", 1200, false, 1, "farm");
 
     // Simple entity with more environments:  create(id, entityType, growTicks, ifRequiresWaterloggedCage, tier, environments list)
     // The id string cannot contain any capital letters or spaces.
-    val water_chicken = entities.create("exampledatapack:waterchicken",<entitytype:minecraft:chicken>, 1800, true, 1, ["farm","sand"]);
+    val water_chicken = entities.create("exampledatapack:waterchicken","minecraft:chicken", 1800, true, 1, ["farm","sand"]);
 ```
 
 
@@ -87,7 +87,7 @@ Growth ticks:
 Entity Type:
 ```zenscript
     // To change the entity type: setEntityType(entityType)
-    cow.setEntityType(<entitytype:minecraft:chicken>);
+    cow.setEntityType("minecraft:chicken");
 ```
 Tier:
 ```zenscript
@@ -115,7 +115,7 @@ With it you can add a new additionalLoot recipe (it won't have any items yet, yo
 ```zenscript
     // New additional loot:  create(id, entityType, ifRemoveFromEntity).
     // The id string cannot contain any capital letters or spaces.
-    val leather = additionalLoots.create("exampledatapack:leatherfrompig",<entitytype:minecraft:pig>, false);
+    val leather = additionalLoots.create("exampledatapack:leatherfrompig",<"minecraft:pig", false);
 ```
 or you can get one of the already existing ones with the **getAdditionalLoot(id)** method:
 ```zenscript
