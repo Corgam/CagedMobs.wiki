@@ -20,5 +20,5 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
 * ### For Caged Mobs 1.X.X:
 
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-Modpacks-support-and-configs)
-  - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-CraftTweaker-support)
+  - [CraftTweaker support (only Minecraft 1.16.5)](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-CraftTweaker-support)
   - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-Datapack-support)
