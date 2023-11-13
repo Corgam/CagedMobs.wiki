@@ -115,7 +115,7 @@ With it you can add a new additionalLoot recipe (it won't have any items yet, yo
 ```zenscript
     // New additional loot:  create(id, entityType, ifRemoveFromEntity).
     // The id string cannot contain any capital letters or spaces.
-    val leather = additionalLoots.create("exampledatapack:leatherfrompig",<"minecraft:pig", false);
+    val leather = additionalLoots.create("exampledatapack:leatherfrompig","minecraft:pig", false);
 ```
 or you can get one of the already existing ones with the **getAdditionalLoot(id)** method:
 ```zenscript
