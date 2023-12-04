@@ -21,3 +21,9 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-Modpacks-support-and-configs)
   - [CraftTweaker support (only Minecraft 1.16.5)](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-CraftTweaker-support)
   - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐1.X.X%5D-Datapack-support)
+
+<p align="center">
+  <img src="https://i.imgur.com/ZulIfrr.png" alt="Caged Mobs Logo" href="https://www.akliz.net/corgam" width=700>
+</p>
+
+**Looking for a server?** Caged Mobs Mod is an official Akliz partner, which provides high-performance game hosting for games like Minecraft, Valheim, Satisfactory, ARK, and more! Use the [discount code](https://www.akliz.net/corgam) to get yourself 20% off your first month and support us!
