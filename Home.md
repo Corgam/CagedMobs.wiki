@@ -13,7 +13,7 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
 * ### Upgrading Guides
   - [Upgrading the support from 1.20.1 to 1.20.2](https://github.com/Corgam/CagedMobs/wiki/Upgrade-Guide-1.20.1-%E2%80%90--1.20.2)
 
-* ### Caged Mobs 2.X.X:
+* ### For Minecraft 1.20.1 and lower
 
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐2.X.X%5D-Modpacks-support-and-configs)
   - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐2.X.X%5D-CraftTweaker-support)
