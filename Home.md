@@ -19,6 +19,7 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
   - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐2.X.X%5D-CraftTweaker-support)
   - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐2.X.X%5D-Datapack-support)
 
+
 <a href="https://www.akliz.net/corgam">
 <p align="center">
   <img src="https://i.imgur.com/ZulIfrr.png" alt="Caged Mobs Logo" width=700>
