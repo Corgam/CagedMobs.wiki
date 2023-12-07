@@ -10,6 +10,9 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
 
 - Go to `Datapack support` pages if you want to add CagedMobs support for your mod or if you want to create your own **datapack** with CagedMob's recipes.
 
+* ### Upgrading Guides
+  - [Upgrading the support from 1.20.1 to 1.20.2](https://github.com/Corgam/CagedMobs/wiki/Upgrade-Guide-1.20.1-%E2%80%90--1.20.2)
+
 * ### For Caged Mobs 2.X.X:
 
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5BCM‐2.X.X%5D-Modpacks-support-and-configs)
