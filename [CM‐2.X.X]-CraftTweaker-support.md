@@ -129,6 +129,8 @@ When you have the **additionalLoot value** you can modify its drops and entity t
 
 To change the additional loot into removing an item, use `setRemoveFromEntity(true)` function.
 
+Note: All additional loot recipes are located in the `cagedmobs:additional_loot/...` folder.
+
 # **Environments**
 ***
 Entities cannot live without environments. With CraftTweaker it's really simple to add them too.
@@ -146,6 +148,7 @@ As always you need to import the manager:
 
 Then you can either create a new environment or modify an old one:
 
+Note: All environment recipes are located in the `cagedmobs:environments/...` folder.
 
 ```zenscript
     // New environment with one tag:  create(id, inputItem, renderBlock, growthModifier, tags)
