@@ -37,8 +37,11 @@ These two entities do not yet have any drops, you need to add them later.
 ### Modifying existing entities:
 
 If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** method.
+
+Note: All standard entities are located in the `cagedmobs:entities/...` folder and the bosses should be read from the `cagedmobs:bosses/` folder.
+
 ```zenscript
-    val cow = entities.getEntity("cagedmobs:mobs/cow");
+    val cow = entities.getEntity("cagedmobs:entities/cow");
 ```
 Environments:
 ```zenscript
@@ -154,7 +157,7 @@ Then you can either create a new environment or modify an old one:
     val home = environments.create("exampledatapack:home",<item:minecraft:oak_log>, <blockstate:minecraft:oak_planks>, 1.0, ["home","house"]);
 
     // Get an old environment:
-    val farm = environments.getEnvironment("cagedmobs:environments/farm");
+    val farm = environments.getEnvironment("cagedmobs:environments/hay_block");
 ```
 Both ways will give you an **Environment value**, which you can use to do further changes.
 
