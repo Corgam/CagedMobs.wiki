@@ -282,7 +282,7 @@ Just keep in mind, that there might be better ways to do it. I recommend looking
     }
 ```
 
-The current `pack_format` value can be found on the Official [Minecraft's Wiki](https://minecraft.wiki/w/Pack_format).
+The `pack_format` value changes based on the Minecraft version. The current one can be found on the Official [Minecraft's Wiki](https://minecraft.wiki/w/Pack_format).
 
 6. Inside the "data" folder, create "cagedmobs" folder and in it create a "recipes" folder. You should have something like this:
 
