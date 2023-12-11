@@ -120,7 +120,10 @@ With it you can add a new additionalLoot recipe (it won't have any items yet, yo
     // The id string cannot contain any capital letters or spaces.
     val leather = additionalLoots.create("exampledatapack:leatherfrompig","minecraft:pig", false);
 ```
-or you can get one of the already existing ones with the **getAdditionalLoot(id)** method:
+or you can get one of the already existing ones with the **getAdditionalLoot(id)** method.
+
+Note: All additional loot recipes are located in the `cagedmobs:additional_loot/...` folder.
+
 ```zenscript
     val rose = additionalLoots.getAdditionalLoot("cagedmobs:additional_loot/wither_rose");
 ```
@@ -128,8 +131,6 @@ or you can get one of the already existing ones with the **getAdditionalLoot(id)
 When you have the **additionalLoot value** you can modify its drops and entity type in the same way as in the entity recipes (with functions: `addLoot()`, `clearLoot()`, `removeLoot()`, and `setEntityType()`).
 
 To change the additional loot into removing an item, use `setRemoveFromEntity(true)` function.
-
-Note: All additional loot recipes are located in the `cagedmobs:additional_loot/...` folder.
 
 # **Environments**
 ***
@@ -146,7 +147,7 @@ As always you need to import the manager:
 
 ### Getting the environment value:
 
-Then you can either create a new environment or modify an old one:
+Then you can either create a new environment or modify an old one.
 
 Note: All environment recipes are located in the `cagedmobs:environments/...` folder.
 
