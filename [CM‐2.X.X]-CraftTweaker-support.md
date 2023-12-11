@@ -38,7 +38,7 @@ These two entities do not yet have any drops, you need to add them later.
 
 If you want to modify an entity you need the **Entity value**, you get it after you create a new entity, or instead you can just use **getEntity** method.
 
-Note: All standard entities are located in the `cagedmobs:entities/...` folder and the bosses should be read from the `cagedmobs:bosses/` folder.
+Note: All standard entities are located in the `cagedmobs:entities/...` folder and the bosses should be read from the `cagedmobs:bosses/...` folder.
 
 ```zenscript
     val cow = entities.getEntity("cagedmobs:entities/cow");
