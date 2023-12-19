@@ -20,10 +20,12 @@ As an example of how to add your own new entity, I will use an already-supported
     {
 	"type": "cagedmobs:entity_data",
 	"entity": "minecraft:chicken",
-	"forge:condition": {
-		"type": "forge:mod_loaded",
-		"modid": "cagedmobs"
-	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"samplerTier": 1,
 	"environments": ["farm"],
 	"growTicks": 1200,
@@ -64,7 +66,7 @@ Where:
 
 * **type** - it represents the type of the recipe, leave it as `cagedmobs:entity_data` to add a new entity.
 
-* **conditions** - used by Forge. The only thing that needs to be changed is the **modid** inside it. Replace it with the mod ID for which your entity JSON is written.
+* **conditions** - used by NeoForge. The only thing that needs to be changed is the **modid** inside it. Replace it with the mod ID for which your entity JSON is written.
 
 * **entity** - it shows the registry key path for the entity. The first part before the colon is a mod id and the second part is the entity registry key. In our chicken example "minecraft:chicken", "minecraft" is a mod id for vanilla Minecraft, and "chicken" is a registry key for the entities registry.
 
@@ -92,10 +94,12 @@ Example of a vanilla creeper:
 ```json
     {
 	"type": "cagedmobs:entity_data",
-	"forge:condition": {
-		"type": "forge:mod_loaded",
-		"modid": "cagedmobs"
-	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"entity": "minecraft:creeper",
 	"samplerTier": 2,
 	"environments": ["cave"],
@@ -138,10 +142,12 @@ It is also really easy to do it. Create a JSON recipe file of type cagedmobs:add
 ```json
     {
 	"type": "cagedmobs:additional_loot_data",
-	"forge:condition": {
-		"type": "forge:mod_loaded",
-		"modid": "cagedmobs"
-	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"entity": "minecraft:pig",
 	"results": [
 		{
@@ -161,7 +167,7 @@ Where:
 
 * **type** - it represents the type of the recipe, leave it as `cagedmobs:additional_loot_data`.
 
-* **conditions** - used by Forge. The only thing that needs to be changed is the **modid** inside it. Replace it with an ID of the mod from which the entity is from. You can also add multiple conditions, in case where you want to add a drop from one mod to the entity from another mod.
+* **conditions** - used by NeoForge. The only thing that needs to be changed is the **modid** inside it. Replace it with an ID of the mod from which the entity is from. You can also add multiple conditions, in case where you want to add a drop from one mod to the entity from another mod.
 
 * **entity** - it shows the registry key path for an entity. The first part before the colon is a mod id and the second part is the entity registry key. In our example "minecraft:pig", "minecraft" is a mod id for vanilla Minecraft, and "pig" is a registry key for the entities registry.
 
@@ -176,10 +182,12 @@ In the new version of Caged Mobs, cages can be now waterlogged and all aquatic e
 ```json
 {
 	"type": "cagedmobs:entity_data",
-	"forge:condition": {
-		"type": "forge:mod_loaded",
-		"modid": "cagedmobs"
-	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"entity": "minecraft:cod",
 	"samplerTier": 1,
 	"environments": ["sand"],
@@ -219,10 +227,12 @@ As an example of how to add your own environment, I will use an already supporte
 ```json
     {
 	"type": "cagedmobs:environment_data",
-	"forge:condition": {
-		"type": "forge:mod_loaded",
-		"modid": "cagedmobs"
-	},
+	"neoforge:conditions": [
+		{
+			"type": "neoforge:mod_loaded",
+			"modid": "cagedmobs"
+		}
+	],
 	"input": {
 		"item": "minecraft:hay_block"
 	},
@@ -235,7 +245,7 @@ As an example of how to add your own environment, I will use an already supporte
 Where:
 
 * **type** - it represents the type of the recipe, leave it as `cagedmobs:environment_data` to add a new environment.
-* **conditions** - used by Forge. The only thing that needs to be changed is the **modid** inside it. Replace it with the mod ID for which your environment is written.
+* **conditions** - used by NeoForge. The only thing that needs to be changed is the **modid** inside it. Replace it with the mod ID for which your environment is written.
 * **input** - it represents which item needs to be right-clicked on the cage to set up this environment. In our farm example, the player needs to right-click the cage with a hay block.
 * **render** - specifies which block the cage needs to render on the floor of the cage.
 * **growModifier** - modifies the growth rate of entities in the cage with this environment (1.0 by default). Bigger number = faster growth.
