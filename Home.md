@@ -16,7 +16,7 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
 
 * ### For Minecraft 1.20.2
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5BNeoForge,-1.20.2%5D-Modpacks-support-and-configs)
-  - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5BNeoForge,-1.20.2%5D-CraftTweaker-support)
+  - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5BNeoForge,-1.20.2%5D-CraftTweaker-support) (NOT IMPLEMENTED!)
   - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5BNeoForge,-1.20.2%5D-Datapack-support)
 
 ## Forge:
