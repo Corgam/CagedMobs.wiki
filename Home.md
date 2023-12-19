@@ -10,8 +10,19 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
 
 - Go to `Datapack support` pages if you want to add CagedMobs support for your mod or if you want to create your own **datapack** with CagedMob's recipes.
 
+
+
+## NeoForge:
+
+* ### For Minecraft 1.20.2
+  - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.2%5D-Modpacks-support-and-configs)
+  - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.2%5D-CraftTweaker-support)
+  - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.2%5D-Datapack-support)
+
+## Forge:
+
 * ### Upgrading Guides
-  - [Upgrading the support from 1.20.1 to 1.20.2](https://github.com/Corgam/CagedMobs/wiki/Upgrade-Guide-1.20.1-%E2%80%90--1.20.2)
+  - [Upgrading for Forge from 1.20.1 to 1.20.2](https://github.com/Corgam/CagedMobs/wiki/Upgrade-Guide-1.20.1-%E2%80%90--1.20.2)
 
 * ### For Minecraft 1.20.2
 
@@ -24,7 +35,6 @@ Welcome to the CagedMobs wiki! Here you can find all the relevant information ab
   - [Modpacks support (Configs)](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.1%5D-Modpacks-support-and-configs)
   - [CraftTweaker support](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.1%5D-CraftTweaker-support)
   - [Datapack support](https://github.com/Corgam/CagedMobs/wiki/%5B1.20.1%5D-Datapack-support)
-
 
 <a href="https://www.akliz.net/corgam">
 <p align="center">
